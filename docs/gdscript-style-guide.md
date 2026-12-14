@@ -2,6 +2,17 @@
 
 GDScriptのコーディングスタイルは基本的に https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_styleguide.html に従う。
 
+### デフォルト引数
+
+原則としてデフォルト引数を使用しない。
+
+引数はメソッドの処理内容と呼び出し側の意図を表す情報として扱う。
+値を指定しないこと自体に意味がある場合も、`null`、空配列、`false` などを呼び出し側で明示する。
+
+引数の組み合わせによって処理の意味が大きく異なる場合は、デフォルト引数による省略を行わず、メソッドの責務や命名の分離を検討する。
+
+エンジンや外部ライブラリの仕様によって必要となる場合は例外とする。
+
 ## メソッド定義時のドキュメントコメントについて
 
 ドキュメントコメントは基本的に https://docs.godotengine.org/en/stable/tutorials/scripting/gdscript/gdscript_documentation_comments.html に従う。
