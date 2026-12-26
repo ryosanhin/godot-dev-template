@@ -30,3 +30,7 @@ addons/*
 third_party/**
 !third_party/**/
 !third_party/**/*.import
+
+# exported files
+dist/*
+!dist/.gdignore
